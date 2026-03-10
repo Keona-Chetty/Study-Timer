@@ -1,5 +1,5 @@
 import tkinter as tk
-import winsound  # for beep sound on Windows
+import winsound  # for beep sound
 
 # ---------- GLOBAL VARIABLES ----------
 time_left = 0
@@ -111,5 +111,6 @@ start_btn.grid(row=0, column=0, padx=10)
 
 reset_btn = tk.Button(button_frame, text="Reset", command=reset_timer, bg="#ef4444", fg="white", width=10)
 reset_btn.grid(row=0, column=1, padx=10)
+
 
 root.mainloop()
